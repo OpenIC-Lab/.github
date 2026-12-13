@@ -20,11 +20,11 @@ OpenIC-Lab（开放集成电路实验室）发起并维护开源芯片论文复�
 
 ## 开源仓库
 
-| 仓库 | 技术栈 | 说明 |
-| :--- | :--- | :--- |
-| [`openic-challenges`](https://github.com/OpenIC-Lab/openic-challenges) | YAML / Markdown / Python | 官方芯片论文复现挑战题库与《参与打榜须知与合规声明》。维护各方向赛题规格（`spec.yaml` 与 `TASK.md`）、L1～L3 分级交付标准及目录校验脚本。 |
-| [`oic`](https://github.com/OpenIC-Lab/oic) | Rust | 官方命令行客户端，零 C 运行时依赖，提供 Linux、macOS 和 Windows 共 8 个平台架构的预编译静态二进制。支持 13 类 Agent 自动挂载模型上下文协议（MCP，Model Context Protocol）与生命周期 Hook、多 Agent 模块契约分工、阶段进度上报、本地静态脱敏扫描以及报告提交与修订。 |
-| [`openic-gallery`](https://github.com/OpenIC-Lab/openic-gallery) | Markdown / JSON / Python | 公开脱敏复现设计报告归档仓库。定义统一的报告元数据（`meta.json`）、正文与波形图目录规范，内置结构与静态脱敏校验脚本（`validate_gallery.py`），经 Pull Request 审核合入后同步展示至平台报告专栏。 |
+| 仓库 | 说明 |
+| :--- | :--- |
+| [`openic-challenges`](https://github.com/OpenIC-Lab/openic-challenges) | 官方芯片论文复现挑战题库与《参与打榜须知与合规声明》。维护各方向赛题规格（`spec.yaml` 与 `TASK.md`）、L1～L3 分级交付标准及目录校验工具。 |
+| [`oic`](https://github.com/OpenIC-Lab/oic) | 官方命令行客户端，提供 Linux、macOS 和 Windows 共 8 个平台架构的预编译二进制。支持 13 类 Agent 自动挂载模型上下文协议（MCP，Model Context Protocol）与生命周期 Hook、多 Agent 模块契约分工、阶段进度上报、本地静态脱敏扫描以及报告提交与修订。 |
+| [`openic-gallery`](https://github.com/OpenIC-Lab/openic-gallery) | 公开脱敏复现设计报告归档仓库。定义统一的报告元数据（`meta.json`）、正文与波形图目录规范，内置结构与静态脱敏校验工具，经 Pull Request 审核合入后同步展示至平台报告专栏。 |
 
 ## 参与流程与合规边界
 
