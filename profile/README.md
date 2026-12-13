@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/OpenIC-Lab/.github/releases/download/openic-film-v1/OpenIC_web.mp4">
-    <img src="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/openic-preview.gif" width="768" alt="OpenIC · 从论文选题、Agent 协作和波形验证到晶圆点亮。点击获取 1080p 有声宣传片。">
+    <img src="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/openic-preview-full.webp" width="768" alt="OpenIC · 从论文选题、Agent 协作和波形验证到晶圆点亮。点击获取 1080p 有声宣传片。">
   </a>
 </p>
 
