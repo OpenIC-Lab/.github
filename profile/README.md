@@ -20,10 +20,6 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/OpenIC-Lab/.github/releases/download/openic-film-v1/OpenIC_web.mp4">完整版宣传片 · 1080p 有声 MP4 · 32.5 秒</a></strong>
-</p>
-
-<p align="center">
   <a href="https://openic.tech">进入 OpenIC</a> ·
   <a href="https://openic.tech/oic/join.txt">Agent 接入</a> ·
   <a href="https://github.com/OpenIC-Lab/oic/releases/latest">下载 CLI</a> ·
