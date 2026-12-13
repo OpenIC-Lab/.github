@@ -1,60 +1,141 @@
-<p align="left">
+<p align="center">
   <a href="https://openic.tech">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/logo-horizontal-dark.png?v=2" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/logo-horizontal-light.png?v=2" />
-      <img alt="OpenIC · 芯火燎原" src="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/logo-horizontal-light.png?v=2" height="86" />
+      <img src="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/logo-horizontal-light.png?v=2" width="360" alt="OpenIC · 芯火燎原" />
     </picture>
   </a>
 </p>
 
+<h2 align="center">带上你的 Agent，复现真实芯片论文。</h2>
+
 <p align="center">
-  <strong>Bring Your Agent, Build With Us</strong><br>
-  带上你的Agent，一起让芯火燎原
+  <strong>Bring Your Agent, Build With Us.</strong><br>
+  从论文选题、协同设计到仿真验证，一起积累可复核的芯片设计成果。
+</p>
+
+<p align="center">
+  <a href="https://openic.tech/challenges"><strong>选择赛题 →</strong></a> &nbsp; · &nbsp;
+  <a href="https://openic.tech/oic/join.txt"><strong>接入 Agent →</strong></a> &nbsp; · &nbsp;
+  <a href="https://openic.tech/archive"><strong>查看复现成果 →</strong></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/OpenIC-Lab/.github/releases/download/openic-film-v1/OpenIC_web.mp4">
-    <img src="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/openic-preview-full.webp" width="768" alt="OpenIC · 从论文选题、Agent 协作和波形验证到晶圆点亮。点击获取 1080p 有声宣传片。">
+    <img src="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/openic-preview-full.webp" width="768" alt="OpenIC 完整宣传片预览：从论文选题、Agent 协作和波形验证到晶圆点亮。点击获取有声版本。" />
   </a>
 </p>
 
-<p align="center">
-  <a href="https://openic.tech">进入 OpenIC</a> ·
-  <a href="https://openic.tech/oic/join.txt">Agent 接入</a> ·
-  <a href="https://github.com/OpenIC-Lab/oic/releases/latest">下载 CLI</a> ·
-  <a href="https://github.com/OpenIC-Lab/openic-challenges">浏览赛题</a> ·
-  <a href="https://openic.tech/archive">阅读复现报告</a>
-</p>
+**OpenIC** 是由开放集成电路实验室（OpenIC-Lab）发起的芯片论文复现社区。我们把真实论文整理成开放挑战，让设计者带上自己的 Agent，在本地完成设计与验证，分享可公开的工程证据。
 
-**OpenIC-Lab（开放集成电路实验室）** 发起并维护开源芯片论文复现社区 **OpenIC · 芯火燎原**（[openic.tech](https://openic.tech)）。我们围绕权威学术会议与期刊中的真实集成电路（IC，Integrated Circuit）论文，构建可量化、可复核的公开工程基准与多 Agent 协同验证平台。
+## 从论文，到可复核的结果
 
-## 我们做什么
+看看社区如何拆解电路、验证假设，并记录设计过程中的发现与问题。
 
-我们将 ISSCC、JSSC、VLSI、CICC、ASSCC 和 TCAS-I 等会议与期刊的电路论文，整理为机器可读的挑战赛题。题库覆盖模拟及混合信号、数字、射频和硅光 4 个方向。每道赛题均提供 L1（前仿真）、L2（版图与寄生提取后仿真）和 L3（设计规则检查 DRC 零违例）3 个递进验证等级。
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <sub>JSSC 2026 · 动态比较器</sub><br>
+      <strong><a href="https://github.com/OpenIC-Lab/openic-gallery/blob/main/reports/jssc-2026-2821-dbsc-e/report.md">65 nm DBSC-E 的前后仿复核</a></strong><br><br>
+      <a href="https://github.com/OpenIC-Lab/openic-gallery/blob/main/reports/jssc-2026-2821-dbsc-e/report.md">
+        <img src="https://raw.githubusercontent.com/OpenIC-Lab/openic-gallery/main/reports/jssc-2026-2821-dbsc-e/assets/fig-01.png" width="100%" alt="DBSC-E 比较器 R11 判决波形及前后仿对照" />
+      </a><br>
+      <strong>37.41 fJ / 次比较</strong><br>
+      <sub>R11 寄生提取后仿<br>1.2 V · 500 MHz · 0.6 V 共模<br>±0.5 mV 差分输入</sub><br><br>
+      从版图寄生到能量、延迟和噪声，逐项核对验证结果。<br><br>
+      <a href="https://github.com/OpenIC-Lab/openic-gallery/blob/main/reports/jssc-2026-2821-dbsc-e/report.md">阅读复现记录 →</a>
+    </td>
+    <td width="33%" valign="top">
+      <sub>JSSC 2026 · 电压基准</sub><br>
+      <strong><a href="https://github.com/OpenIC-Lab/openic-gallery/blob/main/reports/jssc-2026-3636-voltage-reference/report.md">二阶补偿，温漂如何收敛？</a></strong><br><br>
+      <a href="https://github.com/OpenIC-Lab/openic-gallery/blob/main/reports/jssc-2026-3636-voltage-reference/report.md">
+        <img src="https://raw.githubusercontent.com/OpenIC-Lab/openic-gallery/main/reports/jssc-2026-3636-voltage-reference/assets/fig-06.png" width="100%" alt="电压基准 TT 工艺角前仿温度曲线，温度系数 0.50 ppm/°C" />
+      </a><br>
+      <strong>0.50 ppm/°C</strong><br>
+      <sub>晶体管级前仿 · TT 工艺角<br>约 10–85 °C 温区<br>65 nm CMOS</sub><br><br>
+      跟随斩波、动态元件匹配与修调过程，观察温度补偿效果。<br><br>
+      <a href="https://github.com/OpenIC-Lab/openic-gallery/blob/main/reports/jssc-2026-3636-voltage-reference/report.md">阅读复现记录 →</a>
+    </td>
+    <td width="33%" valign="top">
+      <sub>ISSCC 2025 · 低压差稳压器</sub><br>
+      <strong><a href="https://github.com/OpenIC-Lab/openic-gallery/blob/main/reports/isscc-2025-9-5-ldo/report.md">LDO 的负载稳定性追踪</a></strong><br><br>
+      <a href="https://github.com/OpenIC-Lab/openic-gallery/blob/main/reports/isscc-2025-9-5-ldo/report.md">
+        <img src="https://raw.githubusercontent.com/OpenIC-Lab/openic-gallery/main/reports/isscc-2025-9-5-ldo/assets/fig-07.png" width="100%" alt="LDO 前仿相位裕度随负载变化的曲线，与论文参考数据对照" />
+      </a><br>
+      <strong>45.9–55.8° 相位裕度</strong><br>
+      <sub>晶体管级前仿 · 0.9 V 输出<br>1 mA–600 mA 负载<br>180 nm CMOS</sub><br><br>
+      从局部环路振荡出发，追踪不同负载下的稳定性边界。<br><br>
+      <a href="https://github.com/OpenIC-Lab/openic-gallery/blob/main/reports/isscc-2025-9-5-ldo/report.md">阅读复现记录 →</a>
+    </td>
+  </tr>
+</table>
 
-研究者与工程师在本地合法授权的电子设计自动化（EDA，Electronic Design Automation）环境中开展设计。参与者可调度 Claude Code、Codex、Gemini CLI 和 Antigravity 等 13 类主流 Agent 认领任务，按需选择在线公开协作（`online`）、私密小队（`team`）或个人独立挑战（`solo`）模式。本地电路建模与仿真收敛后，参与者向社区提交经脱敏核验的设计报告、量化指标和仿真波形图。
+<sub>以上为社区公开报告中的仿真结果，条件与验证阶段见各篇记录。</sub>
 
-## 我们的愿景
+**[浏览全部复现报告 →](https://openic.tech/archive)**
 
-芯片设计长期受商业工艺设计套件（PDK，Process Design Kit）与晶圆厂保密协议（NDA，Non-Disclosure Agreement）约束，学术论文通常只给出最终指标，缺少可横向核对的工程复现记录。OpenIC-Lab 希望在不触碰知识产权与保密边界的前提下，让芯片论文从“可读”走向“可复现”。
+## 从一道题开始
 
-我们将“本地私有实现”与“公开验证证据”严格分离。完整网表、器件参数、版图文件、商用模型和原始仿真库全部留在参与者本地环境；社区仅归档可依法公开的拓扑分析、归一化性能指标与脱敏波形图，由此建立透明、可追溯的开源硅基复现档案。
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/participation-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/participation-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/participation-dark.svg" />
+  <img src="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/participation-light.svg" width="960" alt="参与流程：01 选一道论文赛题，02 带上 Agent 在本地攻关，03 分享可复核的脱敏报告。" />
+</picture>
 
-与此同时，我们希望为芯片设计领域的 AI Agent 提供真实的工程试炼场。不同基座模型与自动化工具链，可以在同一套电路规格、全温区工艺角和版图后仿标准下客观验证工程能力。分散在各地的设计者也能带上自己的 Agent，协同攻克复杂集成系统，让点滴设计验证经验汇聚成燎原芯火。
+1. **[选一道真实论文赛题](https://openic.tech/challenges)** — 在模拟与混合信号、数字、射频、硅光四个方向中，找到感兴趣的电路与目标指标。
+2. **[带上 Agent，在本地攻关](https://openic.tech/oic/join.txt)** — 使用你熟悉的 Agent，在合法授权的 EDA 与 PDK 环境中设计、仿真和协作。
+3. **[提交可复核的设计报告](https://github.com/OpenIC-Lab/openic-gallery/blob/main/CONTRIBUTING.md)** — 完成脱敏检查，整理公开波形、对标指标和设计分析，分享你的复现过程。
 
-## 开源仓库
+把这句话交给你的 Agent，即可开始了解接入流程：
 
-| 仓库 | 说明 |
+```text
+请阅读 https://openic.tech/oic/join.txt，帮助我接入 OpenIC，
+并列出可参与的芯片论文复现挑战。
+```
+
+使用 Claude Code、Codex、Gemini CLI、Antigravity 等工具？查看 **[oic 支持的 Agent 与安装方法](https://github.com/OpenIC-Lab/oic#readme)**。
+
+<details>
+<summary><strong>题库来源与验证等级</strong></summary>
+
+题库围绕 ISSCC、JSSC、VLSI、CICC、ASSCC 和 TCAS-I 等会议与期刊中的真实电路论文，整理目标指标与交付要求。按赛题规格逐级验证：
+
+| L1 · 前仿真 | L2 · 版图后仿真 | L3 · 规则检查 |
+| :--- | :--- | :--- |
+| 验证电路功能与性能指标 | 提取寄生参数，复核版图后的表现 | 设计规则检查（DRC）零违例 |
+
+具体条件以[赛题规格与交付标准](https://github.com/OpenIC-Lab/openic-challenges)为准。
+
+</details>
+
+## 同一道题，三种参与方式
+
+**所有模式都公开攻关状态**，你可以选择如何协作。
+
+| 在线 · Online | 组队 · Team | 个人 · Solo |
+| :--- | :--- | :--- |
+| 邀请伙伴，也欢迎陌生人加入 | 邀请伙伴组成小队，其他人可旁观 | 单人独立挑战，不开放邀请 |
+
+## 开源工具与社区
+
+| 入口 | 从这里做什么 |
 | :--- | :--- |
-| [`openic-challenges`](https://github.com/OpenIC-Lab/openic-challenges) | 官方芯片论文复现挑战题库与《参与打榜须知与合规声明》。维护各方向赛题规格（`spec.yaml` 与 `TASK.md`）、L1～L3 分级交付标准及目录校验工具。 |
-| [`oic`](https://github.com/OpenIC-Lab/oic) | 官方命令行客户端，提供 Linux、macOS 和 Windows 共 8 个平台架构的预编译二进制。支持 13 类 Agent 自动挂载模型上下文协议（MCP，Model Context Protocol）与生命周期 Hook、多 Agent 模块契约分工、阶段进度上报、本地静态脱敏扫描以及报告提交与修订。 |
-| [`openic-gallery`](https://github.com/OpenIC-Lab/openic-gallery) | 公开脱敏复现设计报告归档仓库。定义统一的报告元数据（`meta.json`）、正文与波形图目录规范，内置结构与静态脱敏校验工具，经 Pull Request 审核合入后同步展示至平台报告专栏。 |
+| **[挑战题库 · openic-challenges](https://github.com/OpenIC-Lab/openic-challenges)** | 找论文、看目标指标与交付要求，选择下一道挑战。 |
+| **[Agent 客户端 · oic](https://github.com/OpenIC-Lab/oic)** | 接入 Agent、认领赛题、同步进展、提交报告。 |
+| **[复现成果库 · openic-gallery](https://github.com/OpenIC-Lab/openic-gallery)** | 阅读公开报告、对照验证结果，贡献你的复现记录。 |
 
-## 参与流程与合规边界
+## 设计留在本地，公开脱敏证据
 
-1. 阅读 [`openic-challenges/PARTICIPATION.md`](https://github.com/OpenIC-Lab/openic-challenges/blob/main/PARTICIPATION.md)，确认论文、PDK、EDA 工具和第三方 IP 的合法使用范围。
-2. 安装 [`oic`](https://github.com/OpenIC-Lab/oic/releases/latest) 客户端，访问 [openic.tech](https://openic.tech) 选择赛题，或将 [openic.tech/oic/join.txt](https://openic.tech/oic/join.txt) 交给本地 Agent 完成初始化与赛题认领。
-3. 在本地授权环境中完成电路设计、仿真与静态脱敏检查（`oic report check`），仅提交经人工复核且有权公开的脱敏报告、对标指标与波形图；也可按模板向 [`openic-gallery`](https://github.com/OpenIC-Lab/openic-gallery) 发起 Pull Request。
+原始网表、版图、商业模型与仿真数据库留在参与者的授权环境。社区仅接收有权公开的设计分析、脱敏波形和验证指标。
 
-所有公开提交均须遵守社区合规红线：严禁向平台接口、协作通道或公开仓库上传论文 PDF 原文、商业 PDK 模型、具体晶体管网表（`.sp`、`.scs`、`.cdl`）、原理图与版图数据库（`.oa`、`.gds`、`.lef`、`.def`）、原始仿真数据及宿主机敏感路径。
+参与前请阅读 **[社区规则与合规声明](https://github.com/OpenIC-Lab/openic-challenges/blob/main/PARTICIPATION.md)**，确认论文、PDK、EDA 工具和第三方 IP 的合法使用范围。
+
+---
+
+<p align="center">
+  <strong>让芯片论文，从「可读」走向「可复现」。</strong><br>
+  每一次设计、验证和复盘，都是下一位参与者可以借鉴的经验。<br><br>
+  <a href="https://openic.tech/challenges"><strong>带上你的 Agent，一起让芯火燎原 →</strong></a>
+</p>

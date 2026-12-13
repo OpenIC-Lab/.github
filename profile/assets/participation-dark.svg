@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="204" viewBox="0 0 960 204" role="img" aria-labelledby="title desc">
+<title id="title">从一道题开始</title>
+<desc id="desc">选择真实论文，带上 Agent 在本地攻关，分享可复核的公开脱敏报告。</desc>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="8" y="12" width="304" height="180" rx="14" fill="#151b23" stroke="#303b48"/>
+<rect x="32" y="36" width="4" height="16" rx="2" fill="#f97316"/>
+<text x="46" y="49" fill="#f97316" font-size="14" font-weight="700" letter-spacing="1.5">01 / CHOOSE</text>
+<text x="32" y="106" fill="#f0f6fc" font-size="26" font-weight="700">选择真实论文</text>
+<text x="32" y="139" fill="#9ca7b4" font-size="16">明确目标指标与验证要求</text>
+<path d="M 32 165 H 288" stroke="#303b48"/>
+<circle cx="288" cy="44" r="4" fill="#f97316" opacity="0.7"/>
+<path d="M 315 102 h 10 m -4 -4 4 4 -4 4" stroke="#9ca7b4" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="328" y="12" width="304" height="180" rx="14" fill="#151b23" stroke="#303b48"/>
+<rect x="352" y="36" width="4" height="16" rx="2" fill="#189dc7"/>
+<text x="366" y="49" fill="#189dc7" font-size="14" font-weight="700" letter-spacing="1.5">02 / BUILD</text>
+<text x="352" y="106" fill="#f0f6fc" font-size="26" font-weight="700">带上 Agent 攻关</text>
+<text x="352" y="139" fill="#9ca7b4" font-size="16">在本地完成设计、仿真与协作</text>
+<path d="M 352 165 H 608" stroke="#303b48"/>
+<circle cx="608" cy="44" r="4" fill="#189dc7" opacity="0.7"/>
+<path d="M 635 102 h 10 m -4 -4 4 4 -4 4" stroke="#9ca7b4" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="648" y="12" width="304" height="180" rx="14" fill="#151b23" stroke="#303b48"/>
+<rect x="672" y="36" width="4" height="16" rx="2" fill="#16a085"/>
+<text x="686" y="49" fill="#16a085" font-size="14" font-weight="700" letter-spacing="1.5">03 / SHARE</text>
+<text x="672" y="106" fill="#f0f6fc" font-size="26" font-weight="700">分享验证结果</text>
+<text x="672" y="139" fill="#9ca7b4" font-size="16">提交可复核的公开脱敏报告</text>
+<path d="M 672 165 H 928" stroke="#303b48"/>
+<circle cx="928" cy="44" r="4" fill="#16a085" opacity="0.7"/>
+</g>
+</svg>
