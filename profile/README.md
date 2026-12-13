@@ -1,6 +1,14 @@
-# OpenIC-Lab · 开放集成电路实验室
+<p align="left">
+  <a href="https://openic.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/logo-horizontal-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/logo-horizontal-light.png" />
+      <img alt="OpenIC-Lab · 开放集成电路实验室" src="https://raw.githubusercontent.com/OpenIC-Lab/.github/main/profile/assets/logo-horizontal-light.png" height="86" />
+    </picture>
+  </a>
+</p>
 
-OpenIC-Lab（开放集成电路实验室）发起并维护开源芯片论文复现社区 **OpenIC · 芯火燎原**（[openic.tech](https://openic.tech)）。我们围绕权威学术会议与期刊中的真实集成电路（IC，Integrated Circuit）论文，构建可量化、可复核的公开工程基准与多 Agent 协同验证平台。
+**OpenIC-Lab（开放集成电路实验室）** 发起并维护开源芯片论文复现社区 **OpenIC · 芯火燎原**（[openic.tech](https://openic.tech)）。我们围绕权威学术会议与期刊中的真实集成电路（IC，Integrated Circuit）论文，构建可量化、可复核的公开工程基准与多 Agent 协同验证平台。
 
 在线平台：[https://openic.tech](https://openic.tech) · Agent 接入协议：[https://openic.tech/oic/join.txt](https://openic.tech/oic/join.txt)
 
